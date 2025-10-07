@@ -58,6 +58,7 @@
 * [striptags](https://github.com/ericnorris/striptags) - An implementation of PHP's strip_tags in Node.js.
 * [parse-next-json-value](https://github.com/ErikOnBike/parse-next-json-value) - Parse next JSON value from string allowing extraneous characters after value.
 * [pluralize](https://github.com/DaniAkash/pluralizer) - A very tiny library to pluralize words
+* [nano-string-utils](https://github.com/Zheruel/nano-string-utils) - Ultra-lightweight string utilities with zero dependencies and tree-shakeable exports.
 
 
 ### Date & Time
@@ -197,6 +198,10 @@
 * [shurley](https://github.com/BrunoBernardino/shurley) - Parses URLs from user input (with potential typos in protocols, bad copy+paste, etc.) and returns a proper URL.
 * [mime-type-check](https://github.com/RocktimSaikia/mime-type-check) - Get the MIME type of a file by its extension.
 * [nanoid](https://github.com/ai/nanoid) - A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript
+
+### Tools
+
+* [npm-deprecated-check](https://github.com/KID-joker/npm-deprecated-check) - Check for deprecated packages and recommend alternative packages.
 
 ## Related lists
 
