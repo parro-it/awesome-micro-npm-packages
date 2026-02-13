@@ -71,6 +71,7 @@
 * [count-days-in-month](https://github.com/shinnn/count-days-in-month) - Get the number of days in a given month.
 * [time-stamp](https://github.com/jonschlinkert/time-stamp) - Get a formatted timestamp.
 * [twas](https://github.com/vutran/twas) - Generate a relative time string (Example: "3 seconds ago")
+* [temporal-parser](https://github.com/taskade/temporal-parser) - Lexer and parser for ISO 8601, RFC 3339, and IXDTF temporal expressions. Zero dependencies.
 
 ### Object
 
