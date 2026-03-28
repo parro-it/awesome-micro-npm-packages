@@ -197,6 +197,7 @@
 * [shurley](https://github.com/BrunoBernardino/shurley) - Parses URLs from user input (with potential typos in protocols, bad copy+paste, etc.) and returns a proper URL.
 * [mime-type-check](https://github.com/RocktimSaikia/mime-type-check) - Get the MIME type of a file by its extension.
 * [nanoid](https://github.com/ai/nanoid) - A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript
+* [neuralflow](https://github.com/omergili/neuralflow) - EU AI Act Article 50 transparency badge for websites. Adds AI disclosure metadata and visible badge with one script tag. 5.1 KB.
 
 ### Tools
 
