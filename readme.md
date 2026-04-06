@@ -5,6 +5,7 @@
 *Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.*
 
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for npm package development orchestration, automated code review, and multi-agent coordination. MIT licensed.
 ## Articles
 
 * [One-line node modules](https://github.com/sindresorhus/ama/issues/10)
