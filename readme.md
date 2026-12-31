@@ -138,6 +138,7 @@
 * [sleep-promise](https://github.com/brummelte/sleep-promise) - Resolves a promise after a specified delay.
 * [is-promise](https://github.com/then/is-promise) - Test whether an object looks like a promises-a+ promise.
 
+- [@viktosou/bloodpressure](https://github.com/z99wE/BloodPressure) - Adaptive concurrency limiter with backpressure; the admission limit follows live CPU, memory and event-loop lag via a native Blood policy, with a WASM fallback.
 ### Data Structure
 
 * [quetie](https://github.com/TomerAberbach/quetie) - Just the cutest and tiniest queue/deque implementation!
